@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nicksfragrance.github.io/nick-s_fragrance/sitemap.xml
